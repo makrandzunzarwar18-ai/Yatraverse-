@@ -1,0 +1,13 @@
+{
+  "name": "yatraverse-root",
+  "version": "1.0.0",
+  "description": "Yatraverse - AI-Powered Integrated Tourism Platform",
+  "private": true,
+  "scripts": {
+    "start": "cmd /c start.bat",
+    "dev": "cmd /c start.bat",
+    "backend": "cd Backend && python run.py",
+    "frontend": "cd Frontend && npm run dev",
+    "build": "cd Frontend && npm run build"
+  }
+}

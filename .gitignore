@@ -1,0 +1,47 @@
+# Environment variables and sensitive files
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Python backend
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database backups and private user data
+backups/
+dump/
+*.bson
+*users.json
+*.db
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+.antigravity/
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Yatraverse - Travel Smarter</title><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"inverse-primary":"#80d5cb","on-tertiary":"#ffffff","surface-tint":"#006a63","on-secondary-container":"#52647b","tertiary-container":"#00776a","surface":"#f6f9ff","surface-container":"#e1f0ff","on-primary":"#ffffff","surface-container-low":"#ecf5ff","inverse-on-surface":"#e6f2ff","primary-fixed-dim":"#80d5cb","primary":"#005c55","on-tertiary-container":"#84ffeb","error":"#ba1a1a","secondary":"#4e6077","on-primary-container":"#a3faef","inverse-surface":"#1f3242","surface-bright":"#f6f9ff","outline-variant":"#bdc9c6","on-tertiary-fixed":"#00201c","tertiary-fixed":"#62fae3","on-secondary-fixed":"#081d30","on-secondary":"#ffffff","on-error":"#ffffff","on-background":"#081d2c","surface-variant":"#d0e5f9","secondary-fixed":"#d1e4ff","on-surface":"#081d2c","secondary-fixed-dim":"#b5c8e3","on-secondary-fixed-variant":"#36485e","surface-container-lowest":"#ffffff","tertiary-fixed-dim":"#3cddc7","primary-fixed":"#9cf2e8","surface-dim":"#c8dcf0","on-primary-fixed-variant":"#00504a","on-surface-variant":"#3e4947","background":"#f6f9ff","on-error-container":"#93000a","on-tertiary-fixed-variant":"#005047","tertiary":"#005c52","on-primary-fixed":"#00201d","surface-container-high":"#d6ebff","secondary-container":"#cee1fc","error-container":"#ffdad6","surface-container-highest":"#d0e5f9","outline":"#6e7977","primary-container":"#0f766e"},borderRadius:{DEFAULT:"1rem",lg:"2rem",xl:"3rem",full:"9999px"},spacing:{"space-lg":"1.5rem","gutter-mobile":"1rem","space-sm":"0.5rem",gutter:"1.5rem","space-md":"1rem","margin-mobile":"1.25rem",margin:"3rem","space-xs":"0.25rem","space-xl":"2.5rem"},fontFamily:{"display-hero-mobile":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-md":["Inter"],"display-hero":["Plus Jakarta Sans"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-xl":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"]},fontSize:{"display-hero-mobile":["36px",{lineHeight:"42px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"16px",letterSpacing:"0.05em",fontWeight:"700"}],"label-lg":["15px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"headline-lg":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-md":["22px",{lineHeight:"30px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-md":["13px",{lineHeight:"18px",letterSpacing:"0.02em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"22px",fontWeight:"400"}],"display-hero":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"800"}],"body-lg":["16px",{lineHeight:"26px",fontWeight:"400"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["28px",{lineHeight:"34px",letterSpacing:"-0.015em",fontWeight:"700"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-6"><div class="flex items-center gap-3 shrink-0"><a class="flex items-center gap-3 group" data-path="home" href="#"><img alt="Yatraverse Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VTt_g4e2suEbPD8mTaUnYY9Uk8WRLXwRnTWXrZchDk_lM05_6c2WFfGvcpi8GpKoLzWrIN-mDbR40ArwbJZpNvJvPYy1gPos6Hu8KSh-yLYoCMkqaFAwI80wAcZf5kcIDlnzz61ljR9Y4AXcTZRblB2cukOLRBDR9Ty0WyI84auwCt_jRPzhy0BlUPF0chO34ycrGpka955SZ_1DSVrA7TTYEMp_flw0VgCtVkKKpiOlje7WWK66E0zEu5"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Yatraverse</span></a></div><nav class="hidden xl:flex items-center gap-7" data-active-classes="text-primary font-label-md"><a aria-current="page" class="transition-colors py-2 text-primary font-label-md" data-path="home" href="#">Home</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="explore" href="#">Explore</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="plan-a-trip" href="#">Plan a Trip</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="experiences" href="#">Experiences</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="about" href="#">About</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="saved-trips" href="#">Saved Trips</a></nav><div class="flex items-center gap-4 shrink-0"><a class="hidden md:inline-flex font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors px-2 py-1" data-path="list-business" href="#">List Your Business</a><a class="hidden sm:inline-flex font-label-md text-label-md text-on-surface hover:text-primary transition-colors px-3 py-2" data-path="login" href="#">Log In</a><a class="inline-flex items-center justify-center font-label-md text-label-md text-on-primary bg-primary-container hover:bg-primary px-5 py-2.5 rounded-full transition-all shadow-[0_2px_8px_-2px_rgba(11,31,51,0.08)]" data-path="signup" href="#">Get Started</a><div class="flex items-center pl-2"><a class="p-0.5 rounded-full ring-2 ring-primary-fixed hover:ring-primary transition-all" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS-dBtFysCXSgZWZkzl3Jylyg2olpd-lJ_Ktb_1uTTRdTMCrHJb_edY0mD9coMEUK_sSKDR-cF8tdIaZGvnEE3T8tSb-MHLwDPL9n-zfymOOhE8EEbEAfkl2UMgMTGSlUN_LIc8NIbc9nRkC1eERFop6Ircnmo9H6iUs5lx4ZIWegTAuJXNQDYevGtrjj_3B1Uc_4GZ2WdCH0IvOUR1u8hK__-zqTJ9Vo5w5RgiyDxAI10Ld5rxWaz4A"/></a></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION A: CINEMATIC HERO & TRIP PLANNER OVERLAP -->
+<section class="relative w-full overflow-hidden bg-surface-container-low pt-8 pb-20 lg:pt-14 lg:pb-28">
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-36 w-80 h-80 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Hero Text -->
+<div class="lg:col-span-7 flex flex-col items-start space-y-6">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high shadow-sm text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-base">auto_awesome</span>
+<span>Next-Gen India Discovery Engine</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight">
+            Your Next <span class="text-primary underline decoration-primary-fixed decoration-wavy decoration-2 underline-offset-8">Adventure</span> Starts Here.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Discover extraordinary places, plan smarter journeys, and experience India your way with hyper-personalized AI itineraries, local secrets, and real-time budget optimization.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-3 bg-primary text-on-primary font-label-lg text-label-lg px-7 py-3.5 rounded-full shadow-lg shadow-primary/20 hover:bg-primary-container transition-all group" href="#trip-planner">
+<span>Plan My Trip</span>
+<span class="w-7 h-7 rounded-full bg-on-primary/20 flex items-center justify-center group-hover:translate-x-1 transition-transform">
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</a>
+<a class="inline-flex items-center gap-2.5 bg-surface-container-lowest text-on-surface font-label-lg text-label-lg px-6 py-3.5 rounded-full shadow-sm hover:bg-surface-container transition-colors" href="#destinations">
+<span class="material-symbols-outlined text-primary text-xl">play_circle</span>
+<span>Explore Destinations</span>
+</a>
+</div>
+<!-- Trust Badges & Avatar Group -->
+<div class="pt-4 flex flex-wrap items-center gap-6">
+<div class="flex -space-x-3 items-center">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm bg-surface-variant" data-alt="Close-up portrait of female traveler wearing a sunhat against mountains, soft warm lighting, cinematic editorial travel portrait style with teal and amber hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUbsI9DaDne3OJ63enzaL4UiNMAOswj5y4qcvlfOcJ0fx94mhPc5Tm03yrpzYa-3QFZl-1htXKjdl5ZIv9M-6KKnCALus7PtSE3Ord4YT3a0i92sbSs-Gar_emtJguukCoTu5bzGfk1ka--FmHTCNs-t3o6To2vY9zxxQqeu3rQWBFuNrf9-84HSno7e_kp-PIZQ7UWfcr-q7-oyLvT-VJFGNgyIjFR_sOduxm291PJv3IU_ckeHSS7w"/>
+<img class="w-11 h-11 rounded-full object-cover shadow-sm bg-surface-variant" data-alt="Portrait of male trekker with backpack smiling in morning mist, Himalayan scenery background, high-end travel journalism aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxUqhf5YFe8QEsAgFPVICtsSvpfpVOhwoFqeZlwdws-GtrIgFcZkwDBA9PyfjKm3u0XzCrJcP8yPJXDB0vLdTr8YRX1v9Jd7SYIRrIACkX-FXlwJV_FBuYAS1Ji57K3CLQ314_P6qJbwSf6YUm-ShhCo28vMbGVbZPO0-ZAk08e_1Psu-WdeRtPFT2xn_MBIX4-uwcma9noy034LqC95PYdo0_-YiyTRfP6dH_r0QuMFfRrPFObrec2A"/>
+<img class="w-11 h-11 rounded-full object-cover shadow-sm bg-surface-variant" data-alt="Portrait of smiling woman traveler with sunglasses on a traditional Kerala boat, lush palm backdrop, natural authentic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwUUg1vXeRkToUzZwuOccOWYbIif89YojEVo0KE7DOxRpF-rDIC-BodD4NyWLddoWU3OrA5A9tC40bwvMa-3qhT7CVz4vkd0dxyVLu-QEAhEpcAyxKypiIwV3b4EZIpUChlZ6fL7gw3mLavlpJIygRmJg7UMKzNgZq8Ty1WsOc47iQifBm8HKXrwP93GdoBADXxNostswRbkv9z3PvyT0w0JDIe0JJfd8Ga77AtGRULmX3r1glFHVHyg"/>
+<div class="w-11 h-11 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-sm text-label-sm shadow-sm">
+                10k+
+              </div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-label-sm text-on-surface ml-1 font-bold">4.9/5</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Personalized journeys • Smarter budgets • 10,000+ happy explorers</p>
+</div>
+</div>
+</div>
+<!-- Layered Editorial Visual Collage -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full h-[480px]">
+<!-- Main Large Image Card -->
+<div class="absolute inset-y-0 right-0 w-4/5 h-[440px] rounded-3xl overflow-hidden shadow-2xl bg-surface-container">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Serene traveler standing on a wooden pier overlooking misty turquoise mountain lake in Ladakh surrounded by snow peaks and dramatic golden hour sunlight, luxury travel photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxjWdTfgETd1t7FWbg9UlR-mkSsRk8ynr23bLJqGsdEdmAfFSqsf0VNtnulz5jkwf7ZooC1ffUanwcUhNzxS5wncgWb2n19GrUqmoGJXHfsJWKH86W1AHSU_jDnpZGNSU7_DiWSpO0cmMP_Y9XRqZF7KVC0xNlZPNmRymP0i1YBjy0awl62vsDWw_qlnJ3I5ptCQ5zx1bvkX8t3NowpUp8fTd_I8b_WbEuKNlKjNJXgcjj04B1pjmCaw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 text-on-primary">
+<span class="inline-block px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-xs font-label-sm font-bold uppercase tracking-wider mb-1.5">Pangong Tso • Ladakh</span>
+<p class="font-headline-sm text-headline-sm leading-tight text-on-primary">High altitude alpine bliss</p>
+</div>
+</div>
+<!-- Overlapping Offset Card -->
+<div class="absolute -bottom-4 left-0 w-3/5 h-64 rounded-2xl overflow-hidden shadow-2xl bg-surface-container-lowest p-2">
+<div class="relative w-full h-full rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Emerald green sprawling tea plantations of Munnar Kerala with winding mist and morning sunbeams, lush organic nature travel photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpXM6_aYOoK8ymvksBPpIt2Kt8wnZkMsgR88Yf1j0i39ZfidF4qM3ZG-VqvSynaA3cFRa8XDL7Cwz17lp1MSmXotNwZL3dTdWfe9U42cKcXMzR6xfud75ONmnke55EVUhQ77xbb3cF92UsbrjICCmuJtO45N1PdQliaRLO08lTMklxdC0qvMd90PZ8o0oedLxlILQRWGEuPMcEB1ULMrmIlGRA8G5kZHNqRwssWkcdFae_elpXuYmNKg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 text-on-primary">
+<span class="text-xs font-label-sm font-semibold text-primary-fixed">Munnar Valleys</span>
+<p class="text-xs text-on-primary/90 font-body-sm">4N/5D • ₹14,200</p>
+</div>
+</div>
+</div>
+<!-- Floating Pill Badge -->
+<div class="absolute top-6 left-4 bg-surface-container-lowest/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">psychology</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface">AI Smart Sync</p>
+<p class="font-body-sm text-body-sm text-primary font-medium">98.4% Match Rate</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION B: FLOATING QUICK TRIP PLANNER WIDGET -->
+<section class="relative max-w-7xl mx-auto px-6 lg:px-12 -mt-10 lg:-mt-14 z-20 w-full" id="trip-planner">
+<div class="bg-surface-container-lowest rounded-3xl shadow-xl p-6 lg:p-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between pb-6 gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">travel_explore</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">AI Trip Architect</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Customize destination, budget, and travel mode instantly</p>
+</div>
+</div>
+<!-- Mode Segmented Switch -->
+<div class="inline-flex p-1 bg-surface-container rounded-full text-on-surface-variant text-label-md font-label-md">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-semibold shadow-sm transition-all" type="button">Instant Planner</button>
+<button class="px-5 py-2 rounded-full hover:text-on-surface transition-all" type="button">Curated Packages</button>
+<button class="px-5 py-2 rounded-full hover:text-on-surface transition-all" type="button">Group Expeditions</button>
+</div>
+</div>
+<!-- Form Grid -->
+<form class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 pt-2" onsubmit="event.preventDefault();">
+<!-- Destination -->
+<div class="flex flex-col bg-surface-container-low rounded-2xl p-3.5 focus-within:ring-2 focus-within:ring-primary/40 transition-all">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-primary">location_on</span> Destination
+          </label>
+<input class="bg-transparent font-headline-sm text-sm text-on-surface font-semibold focus:outline-none w-full" placeholder="Where to? (e.g. Manali, Goa)" type="text" value="Goa &amp; Konkan Coast"/>
+</div>
+<!-- Total Budget in INR -->
+<div class="flex flex-col bg-surface-container-low rounded-2xl p-3.5 focus-within:ring-2 focus-within:ring-primary/40 transition-all">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-primary">payments</span> Total Budget (INR)
+          </label>
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-sm text-primary font-bold">₹</span>
+<input class="bg-transparent font-headline-sm text-sm text-on-surface font-semibold focus:outline-none w-full" placeholder="Budget in ₹" type="text" value="25,000"/>
+</div>
+</div>
+<!-- Duration -->
+<div class="flex flex-col bg-surface-container-low rounded-2xl p-3.5 focus-within:ring-2 focus-within:ring-primary/40 transition-all">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-primary">calendar_today</span> Duration
+          </label>
+<select class="bg-transparent font-headline-sm text-sm text-on-surface font-semibold focus:outline-none w-full cursor-pointer">
+<option>5 Days / 4 Nights</option>
+<option>3 Days Weekend</option>
+<option>7 Days Explorer</option>
+<option>10+ Days Grand Tour</option>
+</select>
+</div>
+<!-- Travellers & Style -->
+<div class="flex flex-col bg-surface-container-low rounded-2xl p-3.5 focus-within:ring-2 focus-within:ring-primary/40 transition-all">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-primary">group</span> Travellers &amp; Style
+          </label>
+<select class="bg-transparent font-headline-sm text-sm text-on-surface font-semibold focus:outline-none w-full cursor-pointer">
+<option>2 Travellers • Balanced</option>
+<option>Solo • Backpacker</option>
+<option>Family (3-4) • Comfort</option>
+<option>Squad (5+) • Adventure</option>
+</select>
+</div>
+<!-- Action Button -->
+<div class="flex items-center">
+<button class="w-full h-full min-h-[58px] bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg rounded-2xl flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all" type="submit">
+<span class="material-symbols-outlined text-xl">auto_fix_high</span>
+<span>Generate Itinerary</span>
+</button>
+</div>
+</form>
+<!-- Quick Category Filter Pills -->
+<div class="flex flex-wrap items-center gap-2 pt-6 mt-6 border-t border-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-on-surface font-bold uppercase tracking-wider mr-2">Trending Themes:</span>
+<button class="px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">forest</span> Himalayan Treks
+        </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">beach_access</span> Coastal Villas
+        </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">temple_hindu</span> Spiritual Trails
+        </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">local_cafe</span> Coffee Estates
+        </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">palette</span> Tribal Crafts
+        </button>
+</div>
+</div>
+</section>
+<!-- SECTION C: POPULAR DESTINATIONS CURATED GALLERY -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-20 w-full" id="destinations">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-widest">Iconic India</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Popular Destinations</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          From historic royal fortresses to tranquil backwaters, discover masterfully curated journeys with end-to-end itineraries, transparent pricing, and handpicked local stays.
+        </p>
+</div>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-2 font-label-md text-label-md text-primary hover:text-primary-container font-semibold transition-colors" href="#">
+<span>View All 48 Regions</span>
+<span class="material-symbols-outlined text-lg">arrow_outward</span>
+</a>
+</div>
+</div>
+<!-- 6-Card Destination Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1: Goa -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sun-drenched colonial villa in Fontainhas Goa with vibrant yellow walls, bougainvillea flowers, cobblestone street, warm vintage tropical lighting, editorial travel magazine style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzDDyCgot4M3Mq7nsZx_OJ5x_XOjw1tOYoNCi4bSpjBAfr2qVjwHPCEHlaPb_y4BeD97UgN4maM8kGisA3SLg1zlfB-llwatOP3YGw3Vu3QfNYcJX5C9b4xD2LTs7Ucei8V4ZTAjGwHq3B60MhRZjFDLHIjZ14GCzsXQ5V1KR8gc-YNPiFoOStYaF4Kp4VjFIaLgwPQcCvhCUkWYS9NrKk3S-Kp7msPq1SXt0aaZksAIWO1hJmMw6a9w"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm font-bold text-primary">
+            Heritage • Coast
+          </div>
+<div class="absolute bottom-4 right-4 bg-on-background/75 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm text-on-primary">
+            5 Days / 4 Nights
+          </div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between space-y-4">
+<div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Goa</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">From <span class="font-headline-sm text-headline-sm text-primary font-bold">₹12,499</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Sun, secluded southern coves, and Latin Quarter Portuguese architecture with farm-to-table seafood trails.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1 text-xs font-label-sm text-secondary">
+<span class="material-symbols-outlined text-sm text-primary">verified</span> 18 Verified Stays
+            </span>
+<button class="inline-flex items-center gap-1.5 text-xs font-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explore</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Manali -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Majestic cedar forest valley in Manali Himachal Pradesh with snowy Himalayan ridge in background, rustic alpine log cabin, crisp mountain atmosphere, warm afternoon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1CLDzlHcB7_OMhYh-LZUV9HipSaVkNkrdWYp9zeu-QWmYw3ADggJAu9HhbqgFudO-KSm9FOsKOEYgyiFuElUzDtRA7qPo3s32ktOkhnZpmTA-5hviRp-wzfM9978P57NQ6Y75rhjYDlv-MM-aBd1k0-FSUtWLB7L5BimX8-dW2ARPtJGraLUMCJso8YhdqrJ1MXKhFXADmDsspz6OyUMv18_9O3jYBky5TUcjwoMDYBGqF9KhM2-w5g"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm font-bold text-primary">
+            Alpine • Adventure
+          </div>
+<div class="absolute bottom-4 right-4 bg-on-background/75 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm text-on-primary">
+            6 Days / 5 Nights
+          </div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between space-y-4">
+<div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Manali</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">From <span class="font-headline-sm text-headline-sm text-primary font-bold">₹14,999</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Himalayan pine ridge trails, Solang valley passes, roaring Beas river riverfront glamping, and Tibetan monasteries.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1 text-xs font-label-sm text-secondary">
+<span class="material-symbols-outlined text-sm text-primary">verified</span> 24 Guided Treks
+            </span>
+<button class="inline-flex items-center gap-1.5 text-xs font-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explore</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Jaipur -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Intricate terracotta pink facade of Hawa Mahal Jaipur Rajasthan during sunset with delicate arches, bustling heritage street beneath, luxury royal travel photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtaRKgihYITIxUyCPuyikZKOivtGz1-LwUtbQ486DS542ZIdWkqhnOnpmtVT5qOYl0ymHP5P_HdTSaLXk1qmTUmP52TVrFZp0BEEGIQThWGtJftRf2KDKSVcoWQaIQQU8SMe1LsGBqJpWy3XDxcdcKMiSyulIjXhd0q0F2-_uA70Uf9Jid3aVgHNAvDOUl7BklcJ1l56YTY4mDx6poRCgsTzy97jw21AR26wmS0NJcjCMXqvrbbprl_Q"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm font-bold text-primary">
+            Royalty • Culture
+          </div>
+<div class="absolute bottom-4 right-4 bg-on-background/75 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm text-on-primary">
+            4 Days / 3 Nights
+          </div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between space-y-4">
+<div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Jaipur</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">From <span class="font-headline-sm text-headline-sm text-primary font-bold">₹9,999</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              The Pink City's astronomical observatories, Amber Fort elephant ramparts, and culinary royal feasts.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1 text-xs font-label-sm text-secondary">
+<span class="material-symbols-outlined text-sm text-primary">verified</span> Haveli Stays Included
+            </span>
+<button class="inline-flex items-center gap-1.5 text-xs font-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explore</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4: Kerala -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional wooden houseboat gliding peacefully on emerald Kerala backwaters lined with dense coconut palms, reflective water surface, calm tropical dawn lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9NDkP_Dd74IsPtyPCDrJsprjnKXb9i5uaJox-liWpl6hPdA12ckUH-DZwYwMJxBXI7_VaKItoPDw6uGIsOAmEmGqyNGJ1puzF-spqnmgEddUf-bOLNPtGhVnFryZI1Yn978cEXuWFFiPCnUxz6kaKqyee8ZXA7i8dNmrlrS23NS4qCGeoqBa02JI3zHlgFm4-fnDyK98zgw6QAyhcRiDxABzZ0L2pgHJoSa-cfa6oC_Qasg9ioMzAww"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm font-bold text-primary">
+            Backwaters • Wellness
+          </div>
+<div class="absolute bottom-4 right-4 bg-on-background/75 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm text-on-primary">
+            6 Days / 5 Nights
+          </div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between space-y-4">
+<div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Kerala</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">From <span class="font-headline-sm text-headline-sm text-primary font-bold">₹16,500</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Alleppey backwater houseboats, Ayurvedic wellness retreats, and Wayanad spice plantation sanctuaries.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1 text-xs font-label-sm text-secondary">
+<span class="material-symbols-outlined text-sm text-primary">verified</span> Private Houseboat Option
+            </span>
+<button class="inline-flex items-center gap-1.5 text-xs font-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explore</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 5: Meghalaya -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Double decker living root bridge in Nongriat Meghalaya over crystalline turquoise mountain stream, lush subtropical jungle foliage, mist and filtered sunlight, adventure travel journalism" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJmw52570s3OJ3LqJZCx5X0OdL_cd_Eq6R4ki2ZkvLMSAFgmbsJjfYhqh8p-MrHHXDyDDMK0qDXJLPYCOQtLrx4FK8q3BWuq32b9FsrNTdg4bFqYFhTOYN3w4cdFp0uG9hQ_yODak-FkmKeMSmU5VRJvNVniU-HZ502T2cj0u4rSvmH3YQoqIcEmcTFOiAkjH1LK68aD2ILTTi-Vi5tailq3njz_mUVIQYEzHwfHOaR3l6GsNDl7Prxg"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm font-bold text-primary">
+            Waterfalls • Eco-Trail
+          </div>
+<div class="absolute bottom-4 right-4 bg-on-background/75 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm text-on-primary">
+            7 Days / 6 Nights
+          </div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between space-y-4">
+<div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Meghalaya</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">From <span class="font-headline-sm text-headline-sm text-primary font-bold">₹18,200</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Double-decker living root bridges, crystalline Umngot river boating in Dawki, and rain-swept Cherrapunji cliffs.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1 text-xs font-label-sm text-secondary">
+<span class="material-symbols-outlined text-sm text-primary">verified</span> Khasi Eco-Guides
+            </span>
+<button class="inline-flex items-center gap-1.5 text-xs font-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explore</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 6: Varanasi -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Ancient stone steps of Varanasi ghats illuminated by hundreds of floating oil lamps and ceremonial brass aarti lamps during evening prayers on holy Ganges river, evocative spiritual travel aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDEbJtj80E_aKGXzyYgZJRuHp2Ovr2M6h31E850RqzQgcAk5QmrYgWWGsfWwIiVLoXWP8auVC5k8MIDzUhoi6jj8m7M1M55_3IUbpVrxfetFs9AInJLkzqJLalMLc5S3woc8UBQlHgUOG531x4CvZGjoIvZfKyxQFukKjOh1rXMgRGAaK6ACRhR1UcsxsZ2KsdDi3iJo79bUbmmnw5bfqwjyCItgzD12vbjgFo3GsVd-q3aJIYUs6OBQ"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm font-bold text-primary">
+            Spiritual • Ancient Lore
+          </div>
+<div class="absolute bottom-4 right-4 bg-on-background/75 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-label-sm text-on-primary">
+            3 Days / 2 Nights
+          </div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between space-y-4">
+<div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Varanasi</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">From <span class="font-headline-sm text-headline-sm text-primary font-bold">₹8,500</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Spiritual Ganga Aarti ceremonies at Dashashwamedh Ghat, historic silk weaver alleys, and sunrise wooden boat rituals.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1 text-xs font-label-sm text-secondary">
+<span class="material-symbols-outlined text-sm text-primary">verified</span> Sunrise Boat Ride Inc.
+            </span>
+<button class="inline-flex items-center gap-1.5 text-xs font-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explore</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION D: DISCOVER HIDDEN GEMS & LESSER-KNOWN WONDERS -->
+<section class="w-full bg-surface-container-low py-20 relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-container/15 text-primary font-label-sm text-label-sm mb-3">
+<span class="material-symbols-outlined text-base">explore_off</span>
+<span>Authentic &amp; Untouched India</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Discover Hidden Gems</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Venture beyond the crowded tourist trails. Uncover sovereign valleys, river island cultures, and deep canyon architectures.
+          </p>
+</div>
+<div class="text-on-surface-variant font-label-md text-label-md flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span>Curated by indigenous local guides</span>
+</div>
+</div>
+<!-- Bento-style Mosaic Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Gem 1: Ziro Valley (Large Feature) -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div class="relative h-72 md:h-80 overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Pristine green pine hills and terraced rice paddy fields of Ziro Valley Arunachal Pradesh with Apatani tribal bamboo houses, soft golden mist, evocative quiet travel photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDwl32ZabczcuWKj6459I5CtSR1PDi2AyCa0XtB2WVdFarPILtoYL94NcfiGOW2ke61qBRggzFlrJMAIgdXwtMX2MOrqjjrlQJw9-etlAy6d7ktEcmlnF2DiwxS5mrNBoNa6E7ca_hlA35xklPmxVx6PNehh4m_4Moq7IPcsuqKruig8lv20r-CR6WOJtDNZ_h0LVF9SGlPiFT-D4zEmeoR12Dn7REEpH1TMSW3opr7WEC6v8p4JUA_Q"/>
+<div class="absolute top-4 left-4 bg-inverse-surface/80 text-inverse-on-surface backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-label-md">
+              Arunachal Pradesh • UNESCO Tentative
+            </div>
+</div>
+<div class="p-8">
+<div class="flex items-center justify-between mb-2">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Ziro Valley</h3>
+<span class="text-primary font-headline-sm text-headline-sm font-bold">₹22,000 / person</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+              Home to the gentle Apatani people, renowned for sustainable organic rice farming, whispering pine ridges, and intimate folk music tradition away from modern noise.
+            </p>
+<div class="flex flex-wrap items-center gap-4 text-xs font-label-sm text-secondary">
+<span class="px-3 py-1 rounded-lg bg-surface-container">Apatani Homestays</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container">Talle Valley Wildlife</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container">Organic Fish-Rice Fields</span>
+</div>
+</div>
+</div>
+<!-- Right Column (2 Stacked Gems) -->
+<div class="md:col-span-5 flex flex-col gap-6">
+<!-- Gem 2: Chopta Meadows -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 p-6 flex flex-col justify-between">
+<div class="flex items-center gap-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Chopta alpine meadow Uttarakhand with blooming red rhododendron flowers, lush grass, distant snow clad Garhwal peaks, pristine Himalayan mountain landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA01bdb0oALEWdJT-meFqpriIEReuYxvI81v50jp0__OYivz5mdrimvurYS4WpPCgFQySNa5V_zlDPnmvtMLI_5QKvWZXIxy-Fcwf7F07MzjrriZ8NaMkuQ2s7cJIKL91iYol4_lhCIg0aE956DtlKDHpU86liBALV4ZgRuHXAtObCOhhFnGwA5puYenHp4qoXn1OFWiD6FtO1fxMm9zKjl01scSmWcgjyOemCan7QuIsSTMYAPDwcVaA"/>
+</div>
+<div class="space-y-1">
+<span class="text-xs font-label-sm text-primary font-bold uppercase tracking-wider">Uttarakhand</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Chopta Meadows</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">The Mini Switzerland of India • Tungnath Trail</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 mt-4 border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Avg Budget: <strong class="text-on-surface">₹11,500</strong></span>
+<a class="text-primary font-label-sm text-label-sm font-bold hover:underline flex items-center gap-1" href="#">Details <span class="material-symbols-outlined text-sm">chevron_right</span></a>
+</div>
+</div>
+<!-- Gem 3: Majuli Island -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 p-6 flex flex-col justify-between">
+<div class="flex items-center gap-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Majuli island Brahmaputra river Assam with traditional monk performing classical mask making art inside an ancient Satra monastery, gentle warm atmospheric sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtbkj_MD50i9CGiNhzo7ZWmjTzDpFvWHxpJobIQdD0bQN5OXnAY6pbQk8QgXIc_rLnp-Zr2ZobAR6KsjlDtUl2fEAbmA8aKxOycEDwe2kN1D949VwtyVebhihEkw0AzlMgUaZcVzYoBZLm0EIEITwSOJKgONIae3qApjMvFb9mQv1RyhkPQG1calZqnzy09ZSNGvWlYdAjpjE3MdF_BlVubZaoEvvEO_Ltk5AyzcBfqKo5TSFBVohAzQ"/>
+</div>
+<div class="space-y-1">
+<span class="text-xs font-label-sm text-primary font-bold uppercase tracking-wider">Assam</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Majuli River Island</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">World's largest river island • Neo-Vaishnavite Satras</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 mt-4 border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Avg Budget: <strong class="text-on-surface">₹13,800</strong></span>
+<a class="text-primary font-label-sm text-label-sm font-bold hover:underline flex items-center gap-1" href="#">Details <span class="material-symbols-outlined text-sm">chevron_right</span></a>
+</div>
+</div>
+<!-- Gem 4: Gandikota Canyon -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 p-6 flex flex-col justify-between">
+<div class="flex items-center gap-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Grand Canyon of India Gandikota Andhra Pradesh with Pennar river cutting through red granite gorge cliffs, dramatic fortress ruins on rim at golden sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg3m-BS1BRV9KhfzO54jD549xLhU-Sy_ujEWhe9cSdKJHGxz7b-HRlMSSQrTVpIrAqJ-s_NO4E-fRGH_UMyuTah6CwJSh2ewaBQ-vRCBUzqC_mW6IbbCqBfHTMcXqHDyRlPvKVdgv7Q34dd5fp9mnrJXYnlA8JUYYEI_sZOzrU4Kw-yhMAvDtmS4wbphBw_TvNZJxIYdHtmXYZRfRPzcrpOpcKCmDlWytojpQYKOn6OW6AQI21zjVMZA"/>
+</div>
+<div class="space-y-1">
+<span class="text-xs font-label-sm text-primary font-bold uppercase tracking-wider">Andhra Pradesh</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Gandikota Gorge</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">The Grand Canyon of India • 13th-century Fort</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 mt-4 border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Avg Budget: <strong class="text-on-surface">₹7,200</strong></span>
+<a class="text-primary font-label-sm text-label-sm font-bold hover:underline flex items-center gap-1" href="#">Details <span class="material-symbols-outlined text-sm">chevron_right</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION E: HOW YATRAVERSE WORKS (4-STEP MILESTONE PIPELINE) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-24 w-full">
+<div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-widest">Effortless Discovery</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">How Yatraverse Works</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        From a vague idea to your boarding pass: our algorithmic planning engine crafts intelligent journeys in seconds.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+<!-- Step 1 -->
+<div class="relative flex flex-col items-start bg-surface-container-lowest p-7 rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-headline-md text-headline-md mb-6 shadow-inner">
+          01
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Tell Us Your Preferences</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Input your budget, dates, companions, and vibe—whether you crave deep meditation, culinary strolls, or rugged summit trekking.
+        </p>
+<div class="mt-6 pt-4 border-t border-surface-container w-full flex items-center gap-2 text-xs font-label-sm text-primary">
+<span class="material-symbols-outlined text-base">tune</span>
+<span>100% Adaptive Inputs</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex flex-col items-start bg-surface-container-lowest p-7 rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-14 h-14 rounded-2xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-headline-md text-headline-md mb-6 shadow-inner">
+          02
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">AI Synthesizes Route</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Our model analyzes road transit times, optimal sunlight windows, hidden crowds, and local festival calendars to build daily flow.
+        </p>
+<div class="mt-6 pt-4 border-t border-surface-container w-full flex items-center gap-2 text-xs font-label-sm text-primary">
+<span class="material-symbols-outlined text-base">hub</span>
+<span>Smart Route Optimization</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex flex-col items-start bg-surface-container-lowest p-7 rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-headline-md text-headline-md mb-6 shadow-inner">
+          03
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Review Budget Breakdown</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          No vague costs. Receive itemized INR projections for stays, local state transport, permits, dining, and emergency buffers.
+        </p>
+<div class="mt-6 pt-4 border-t border-surface-container w-full flex items-center gap-2 text-xs font-label-sm text-primary">
+<span class="material-symbols-outlined text-base">account_balance_wallet</span>
+<span>Zero Hidden Upcharges</span>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative flex flex-col items-start bg-surface-container-lowest p-7 rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-14 h-14 rounded-2xl bg-primary text-on-primary flex items-center justify-center font-headline-md text-headline-md mb-6 shadow-md">
+          04
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Experience Local Magic</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Access your digital pass offline. Connect with verified native guides, homestay hosts, and curated artisan co-operatives.
+        </p>
+<div class="mt-6 pt-4 border-t border-surface-container w-full flex items-center gap-2 text-xs font-label-sm text-primary">
+<span class="material-symbols-outlined text-base">verified</span>
+<span>Native Host Verified</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION F: WHY CHOOSE YATRAVERSE? (FEATURE MATRIX) -->
+<section class="w-full bg-surface-container-lowest py-20 border-y border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-xl mx-auto mb-16 space-y-2">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-widest">Built For Modern Explorers</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Why Choose Yatraverse?</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="p-8 rounded-3xl bg-surface-container-low flex flex-col items-start space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">neurology</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">AI-Powered Personalization</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Every day is calculated around your specific stamina, waking habits, dietary needs, and scenic preferences—no generic cookie-cutter templates.
+          </p>
+</div>
+<!-- Feature 2 -->
+<div class="p-8 rounded-3xl bg-surface-container-low flex flex-col items-start space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">currency_rupee</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Budget-Aware Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Specify a target INR cap. Our algorithm recommends verified homestays and rail/road itineraries that keep you comfortably under limit.
+          </p>
+</div>
+<!-- Feature 3 -->
+<div class="p-8 rounded-3xl bg-surface-container-low flex flex-col items-start space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">calendar_month</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Day-Wise Travel Flow</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Synchronized hourly breakdowns with realistic buffer times for mountain switchbacks, monsoon detours, and authentic chai breaks.
+          </p>
+</div>
+<!-- Feature 4 -->
+<div class="p-8 rounded-3xl bg-surface-container-low flex flex-col items-start space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">storefront</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Direct Local Discovery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Connect directly with rural homestay elders, regional boatmen, and indigenous nature experts with zero middleman commissions.
+          </p>
+</div>
+<!-- Feature 5 -->
+<div class="p-8 rounded-3xl bg-surface-container-low flex flex-col items-start space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">edit_road</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Flexible On-The-Fly Edits</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Flight delayed? Want to linger in a tea cafe for two more hours? Rebalance your remaining days with a single tap.
+          </p>
+</div>
+<!-- Feature 6 -->
+<div class="p-8 rounded-3xl bg-surface-container-low flex flex-col items-start space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Verified Safety Insights</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Live weather hazard alerts, road condition advisories, female solo traveler ratings, and local helpline integration for every district.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION G: TRAVEL BETTER. SUPPORT LOCAL. (ECOSYSTEM SHOWCASE) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-24 w-full">
+<div class="bg-surface-container-high rounded-3xl overflow-hidden relative p-8 lg:p-14">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-base">eco</span>
+<span>Ethical Tourism Alliance</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">
+            Travel Better. <span class="text-primary">Support Local.</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Over 68% of travel expenditure typically leaves the destination community. Yatraverse connects you directly with family-run homestays, licensed village guides, and GI-tagged craft co-operatives so your journey enriches the lands you cherish.
+          </p>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-2">
+<div>
+<p class="font-headline-lg text-headline-lg text-primary font-bold">1,840+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Local Homestays</p>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-primary font-bold">520+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Certified Village Guides</p>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-primary font-bold">₹4.2 Cr</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Direct Host Earnings</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4 pt-4">
+<a class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-lg">add_business</span>
+<span>List Your Business</span>
+</a>
+<a class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">badge</span>
+<span>Explore Local Guides</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="rounded-3xl overflow-hidden shadow-2xl bg-surface-container-lowest p-3">
+<img class="w-full h-80 rounded-2xl object-cover" data-alt="Traditional Indian potter artisan in Rajasthan shaping clay pot on wooden wheel outdoors with courtyard sunlight, authentic cultural craftsman portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKWt7LJkhDlR5RZlL3pxy74JGCLmx-j6SC8bB3O3PxVa_J0bRN66_CfvB8nw-HlH3MJ8Tb_tbtHXmwHAMjiz8zWcfiI0bgwqV0GGpe0iu0KVcMCjWBPVI6mW3SsbcobJgljSrZrwGMD2cwNnq4Ev1igGn1ZZrrIQcZPhuOTyRADJXX3LB6aClNWJyuFmwa_Jvhm99wzTHP57mKk385JwegP9bJhMF7R85J-Z72gKmrgaUDHcOQ8VBEqg"/>
+<div class="p-4 flex items-center justify-between">
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Kalyan Singhji</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Master Potter • Molela Terracotta, Rajsamand</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-xs font-label-sm font-bold">GI Verified</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION H: EDITORIAL TRAVEL STORIES & TESTIMONIALS -->
+<section class="w-full bg-on-background text-on-primary py-24 relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<span class="font-label-sm text-label-sm text-primary-fixed font-bold uppercase tracking-widest">Traveler Field Notes</span>
+<h2 class="font-headline-xl text-headline-xl text-on-primary mt-2">What Our Explorers Say</h2>
+</div>
+<p class="font-body-md text-body-md text-inverse-on-surface/80 max-w-md">
+          Unfiltered stories and verified itineraries generated by our algorithm and executed across India.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-inverse-surface/80 rounded-3xl p-8 flex flex-col justify-between space-y-6 border border-on-primary/10">
+<div class="space-y-4">
+<div class="flex items-center gap-1 text-primary-fixed">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-inverse-on-surface leading-relaxed italic">
+              “The AI calculated our 5-day Spiti route accounting for acclimatization stops in Kalpa. We stayed at an orchard homestay that wasn’t even on Google Maps. Pure magic.”
+            </p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-on-primary/10">
+<img class="w-12 h-12 rounded-full object-cover bg-surface-variant" data-alt="Portrait of young Indian woman with glasses and wool scarf smiling outdoors in winter, natural ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuolIX96JqXf6wGJzZZT9-LN11Bp_cC34cLu27AAAPlwwlriTQhlqWdWSiKLhABeUOmy7ip7iYKui4TJiJVnAIv9b2sA7D6H98jod6BxWTrQg1ejE4W577oVhTKVl-3xKk7RB3A5so8_p4Ro6x_Rxa0vtBdkE-qBgKFT9eeYTFgFAzy1fCyYci0oh95SLUwC7gXy4fMHFiZy72Ehnzu9iXKj6MVuB0Xof5J42Yn7S1TNQ0316fcdWm3Q"/>
+<div>
+<h4 class="font-headline-sm text-sm text-on-primary">Ananya Deshmukh</h4>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/70">Pune • Spiti Valley Solo Explorer</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-inverse-surface/80 rounded-3xl p-8 flex flex-col justify-between space-y-6 border border-on-primary/10">
+<div class="space-y-4">
+<div class="flex items-center gap-1 text-primary-fixed">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-inverse-on-surface leading-relaxed italic">
+              “We had a strict budget of ₹30,000 for our 4-person family trip to Coorg. Yatraverse allocated every rupee accurately, from filter coffee plantation walks to river rafting.”
+            </p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-on-primary/10">
+<img class="w-12 h-12 rounded-full object-cover bg-surface-variant" data-alt="Portrait of smiling Indian father in casual jacket against coffee plantation trees, bright clear outdoor portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCLBbOh9_DzhJp8Ddv-rvxfgN23aY3aIp_d0krjJINzRqZm0HkmGe9Uhwy0hWphIj1PK8_j-c0SX83m5Z8w3p8j3FoVmZ7AnivsDLkmjlmQ94_ZxngQxzqMUcihE3ILQxgMyIawTpXO39INF8HYu2NaT0eV50iWE_Z2QdpyoN1JGIvTNPnl7qEBaJPoKW8RfFC64I-fqxCasWLTAgIO3j3wstW4neP9FtY7dU7J3W2q3_NAv8XxfhvXA"/>
+<div>
+<h4 class="font-headline-sm text-sm text-on-primary">Rohan &amp; Priya Nair</h4>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/70">Bengaluru • Family Holiday</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-inverse-surface/80 rounded-3xl p-8 flex flex-col justify-between space-y-6 border border-on-primary/10">
+<div class="space-y-4">
+<div class="flex items-center gap-1 text-primary-fixed">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-inverse-on-surface leading-relaxed italic">
+              “The living root bridge hike in Meghalaya had accurate terrain steepness warnings. Our Khasi guide arranged by Yatraverse brought homemade bamboo rice! Unmatched authenticity.”
+            </p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-on-primary/10">
+<img class="w-12 h-12 rounded-full object-cover bg-surface-variant" data-alt="Portrait of young adventurous traveler with camera around neck in lush forest, vibrant cinematic nature photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMBA3lpLs0hG8yuyV3GnxZCkZetlmTv6uN1fOMOeJs4FW06d-_lB_Gi4g4M3MTFbFU2eUQazwjVpefdqrOhqjRNoZRjYU8MlFenZuDgSIlcMZl8QNFklJhHBKbXsJz3HzN_YkwykVP8ymxHNM44G785xqtKjUjqFJwXu3Gb39zDsnoTTPCD2epUJGv3GrdJ9iZeXyRxJMxbihX_R04OTsNtYOE6UlmPnIBHPzdGZX5fDGFJAawjK_URQ"/>
+<div>
+<h4 class="font-headline-sm text-sm text-on-primary">Kabir Mehta</h4>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/70">Delhi • Meghalaya Eco-Trek</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION I: FINAL CALL TO ACTION BANNER -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-20 w-full">
+<div class="bg-primary rounded-3xl p-10 lg:p-16 text-on-primary text-center relative overflow-hidden shadow-2xl">
+<div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-tertiary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl mx-auto space-y-6">
+<span class="inline-block px-3.5 py-1.5 rounded-full bg-on-primary/10 text-on-primary font-label-sm text-label-sm uppercase tracking-widest">Start Exploring In Seconds</span>
+<h2 class="font-headline-xl text-headline-xl text-on-primary">
+          Your Journey Deserves a Better Plan.
+        </h2>
+<p class="font-body-lg text-body-lg text-on-primary/90 max-w-2xl mx-auto">
+          Say goodbye to thirty open browser tabs, disorganized bookmarks, and confusing quote inquiries. Let Yatraverse curate your dream Indian journey right now.
+        </p>
+<div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+<a class="inline-flex items-center gap-2 bg-on-primary text-primary font-label-lg text-label-lg px-8 py-4 rounded-full shadow-lg hover:bg-surface-container transition-all" href="#trip-planner">
+<span class="material-symbols-outlined text-xl">map</span>
+<span>Plan Your Trip</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-primary-container text-on-primary font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-primary-container/80 transition-all" href="#destinations">
+<span class="material-symbols-outlined text-xl">auto_awesome</span>
+<span>Explore Hidden Gems</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low border-t border-outline-variant/30"><div class="max-w-7xl mx-auto px-6 lg:px-12 pt-16 pb-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 lg:gap-8 pb-12 border-b border-outline-variant/30"><div class="lg:col-span-2 flex flex-col justify-between space-y-6"><div class="space-y-4"><div class="flex items-center gap-3"><img alt="Yatraverse Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VTt_g4e2suEbPD8mTaUnYY9Uk8WRLXwRnTWXrZchDk_lM05_6c2WFfGvcpi8GpKoLzWrIN-mDbR40ArwbJZpNvJvPYy1gPos6Hu8KSh-yLYoCMkqaFAwI80wAcZf5kcIDlnzz61ljR9Y4AXcTZRblB2cukOLRBDR9Ty0WyI84auwCt_jRPzhy0BlUPF0chO34ycrGpka955SZ_1DSVrA7TTYEMp_flw0VgCtVkKKpiOlje7WWK66E0zEu5"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Yatraverse</span></div><p class="font-headline-sm text-headline-sm text-primary font-bold">Discover More. Travel Smarter.</p><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">AI-Powered travel planning and local tourism discovery across India and beyond.</p></div><div class="flex items-center gap-3"><span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-surface-container-high text-primary">India Discovery Engine</span><span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-primary-fixed text-on-primary-fixed">v2.4 AI Live</span></div></div><div class="flex flex-col space-y-4"><h4 class="font-label-lg text-label-lg text-on-surface font-bold tracking-tight">Explore</h4><ul class="space-y-2.5"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Goa</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Manali</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Kerala</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Meghalaya</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Hidden Gems</a></li></ul></div><div class="flex flex-col space-y-4"><h4 class="font-label-lg text-label-lg text-on-surface font-bold tracking-tight">Planning</h4><ul class="space-y-2.5"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">AI Trip Planner</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Budget Calculator</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Custom Itineraries</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Stays &amp; Villas</a></li></ul></div><div class="flex flex-col space-y-4"><h4 class="font-label-lg text-label-lg text-on-surface font-bold tracking-tight">Community &amp; Partners</h4><ul class="space-y-2.5"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">List Your Business</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Local Guides</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Tourism Ecosystem</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Partner Program</a></li></ul></div><div class="flex flex-col space-y-4"><h4 class="font-label-lg text-label-lg text-on-surface font-bold tracking-tight">Company &amp; Legal</h4><ul class="space-y-2.5"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">About Us</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Contact</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Privacy Policy</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Terms &amp; Conditions</a></li></ul></div></div><div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4"><p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-left">© 2025 Yatraverse Inc. All rights reserved. Platform displays curated demo itinerary and regional tourism data.</p><div class="flex items-center gap-5 text-on-surface-variant"><a aria-label="Explore Map" class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-xl">explore</span></a><a aria-label="Public Community" class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-xl">public</span></a><a aria-label="Support Hub" class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-xl">support_agent</span></a><a aria-label="Verified Reviews" class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-xl">verified</span></a></div></div></div></footer></body></html>
